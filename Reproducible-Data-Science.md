@@ -29,5 +29,11 @@ py.test --nbval notebook.ipynb
 ## Open Datasets
 Publish your datasets in an open way. Get a DOI so they are citable. Use Zenodo or Figshare
 
-##
+## Data Pipeline
+* Raw data should not be touched. Write a script to download it in its purest form to data/raw
+* Write a script to extract and process it 
 
+```
+raw (or external) -> interim steps -> processed
+```
+Your scripts will work with the data in processed
